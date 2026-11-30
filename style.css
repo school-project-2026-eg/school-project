@@ -70,6 +70,18 @@ li a:active {
     box-shadow: none;
 }
 
+/* The small students link at the bottom */
+.students {
+    text-align: right;
+    margin-top: 60px;
+}
+
+.students a {
+    color: #999999;
+    font-size: 14px;
+    font-weight: normal;
+}
+
 /* Photos of the work */
 img {
     max-width: 100%;
