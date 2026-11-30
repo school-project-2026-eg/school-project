@@ -1,4 +1,4 @@
-/* page */
+/* The whole page */
 body {
     background-color: #ffffff;
     font-family: "Trebuchet MS", sans-serif;
@@ -10,7 +10,7 @@ body {
     border-bottom: 12px solid #111111;
 }
 
-/*Main title */
+/* Main title */
 h1 {
     font-size: 46px;
     border-bottom: 6px solid #e8c55a;
@@ -25,12 +25,12 @@ h2 {
     border-radius: 20px;
 }
 
-/* Name ofstudent above work */
+/* Name of the student above her work */
 h3 {
     color: #ce1126;
 }
 
-/*Lists */
+/* Lists */
 ul {
     list-style: none;
     padding: 0;
@@ -47,7 +47,7 @@ a {
     font-weight: bold;
 }
 
-/*  links style */
+/* Subject links look like stickers */
 li a {
     display: inline-block;
     background-color: #ce1126;
@@ -61,6 +61,14 @@ li a {
 
 /* Photos of the work */
 img {
+    max-width: 100%;
+    border: 2px solid #111111;
+    box-shadow: 4px 4px 0 #e8c55a;
+    margin-bottom: 30px;
+}
+
+/* The work of the students (photos and PDF files) */
+iframe {
     max-width: 100%;
     border: 2px solid #111111;
     box-shadow: 4px 4px 0 #e8c55a;
