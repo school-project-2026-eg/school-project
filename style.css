@@ -61,7 +61,7 @@ li a {
 
 /* When the mouse is on the button */
 li a:hover {
-    background-color: #a50e1f;
+    background-color: #111111;
 }
 
 /* When the button is clicked: it looks pressed */

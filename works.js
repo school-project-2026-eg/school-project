@@ -20,7 +20,8 @@ Papa.parse(sheetLink, {
             var photos = row[4];
 
             // Show only the work of this page's subject
-            if (subject == pageSubject) {
+            // (if the subject has this page's word in it, like "History")
+            if (subject && subject.includes(pageSubject)) {
 
                 // Unit and name of the student
                 box.innerHTML += "<h3>Unit " + unit + " - " + name + "</h3>";
